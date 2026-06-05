@@ -1,0 +1,19 @@
+# Secrets — ne JAMAIS commiter
+.env
+firebase-service-account*.json
+*-service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+src/*.egg-info/
+.venv/
+venv/
+
+# Firebase / outils
+.firebase/
+
+# IDE / OS
+.DS_Store
+google-cloud-sdk/
+.idea/
